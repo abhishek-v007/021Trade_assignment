@@ -121,3 +121,14 @@ Desktop.ini
 *.tmp
 *.orig
 .cache/
+
+# Platform scaffolding (regenerate locally with: flutter create .)
+android/
+ios/
+linux/
+macos/
+windows/
+web/
+.metadata
+.idea/
+*.iml

@@ -5,9 +5,12 @@ Flutter trading assignment. **All 4 features** are implemented.
 ## Run
 
 ```bash
+flutter create . --project-name watchlist_app
 flutter pub get
 flutter run
 ```
+
+`flutter create .` generates `android` / `ios` / `web` (ignored in git). Safe on an existing project — it won’t overwrite `lib/`.
 
 Requirements: Flutter stable, Dart 3.0+.
 
